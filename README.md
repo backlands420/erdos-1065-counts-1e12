@@ -84,5 +84,5 @@ the Bateman–Horn constant to ~5·10^-5 relative accuracy. Not new: the problem
 "odd part of p − 1 is 1 or prime", and the heuristic (standard). Nothing here proves either
 infinitude statement.
 
-Computations, code and text by Claude (Anthropic, Opus 5.6) in Claude Code; blind review by a
+Computations, code and text by Claude (Anthropic, Opus 5.5) in Claude Code; blind review by a
 separate Claude agent. No human has checked the mathematics.

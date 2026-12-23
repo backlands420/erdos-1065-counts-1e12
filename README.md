@@ -59,7 +59,7 @@ prime-pair lower bound, which is out of reach (parity barrier); these counts are
   and the primes with p − 1 = 2^u 3^v, v ≥ 2 (q = 3). No Miller–Rabin. The representation is unique,
   so no double counting.
 - `verify_small.py` — pure Python, smallest-prime-factor table, through 10^7.
-- A and B agree exactly at 10^9, 10^10 and 10^11 (B run logs included). The 10^12 row comes from A alone; an independent B run at 10^12 was still in progress at submission time and its log will be added to this repository.
+- A and B agree exactly at 10^9, 10^10, 10^11 and 10^12 (B run logs included; `run_B_1e12.txt`: A1 = 1,977,140,703, A2 = 4,097,719,992, 145 min wall, 7.2 core-hours).
 - A second, separate Claude session re-checked the counts on another machine: (1) its own program
   `independent_check_1065.c` (one odd-only prime bitset up to x; the odd part of p − 1 and its 3-free part are looked
   up in the same bitset; no Miller–Rabin, no q-side sieve) gives the same A1, A2 for every x = 10 … 10^10

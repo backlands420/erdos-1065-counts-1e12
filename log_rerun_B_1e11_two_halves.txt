@@ -1,0 +1,10 @@
+B X=100000000000 A1=131160296 A2=253932569 diff=122772273 (fermat=5, 3-smooth p-1 with v>=2: 64)
+
+real	30m27.292s
+user	0m0.015s
+sys	0m0.015s
+B X=100000000000 A1=107337608 A2=242366150 diff=135028542 (fermat=0, 3-smooth p-1 with v>=2: 0)
+
+real	27m45.863s
+user	0m0.015s
+sys	0m0.031s

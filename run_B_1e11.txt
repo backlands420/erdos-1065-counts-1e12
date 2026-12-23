@@ -1,0 +1,7 @@
+B X=100000000000 A1=238497904 A2=496298719 diff=257800815 (fermat=5, 3-smooth p-1 with v>=2: 64)
+
+real	16m50.538s
+user	49m29.368s
+sys	0m0.478s
+
+[exited with code 0]
